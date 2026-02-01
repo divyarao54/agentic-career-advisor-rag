@@ -1,0 +1,32 @@
+# Core
+streamlit
+pandas
+numpy
+
+# RAG & Embeddings (Local)
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+
+# LLM (HF API)
+huggingface-hub
+transformers
+torch
+
+# Audio Processing
+speechrecognition
+pyaudio
+gtts
+pydub
+
+# Utilities
+python-dotenv
+scikit-learn
+plotly
+
+#Scraper
+selenium
+webdriver-manager
+beautifulsoup4
